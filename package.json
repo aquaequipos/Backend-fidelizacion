@@ -1,0 +1,28 @@
+{
+  "name": "backend_app_fidelizacion",
+  "version": "1.0.0",
+  "private": true,
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "desactivar-temporadas": "node scripts/desactivarTemporadasVencidas.js",
+    "actualizar-temporadas": "node scripts/actualizarEstadoTemporadas.js",
+    "desactivar-temporadas:prod": "node scripts/desactivarTemporadasVencidas.js >> logs/cron-temporadas.log 2>&1"
+  },
+  "dependencies": {
+    "axios": "^1.13.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.1.4",
+    "express": "^4.18.2",
+    "firebase-admin": "^13.5.0",
+    "multer": "^2.0.2",
+    "mysql2": "^3.3.0",
+    "sequelize": "^6.32.1",
+    "socket.io": "^4.8.1",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
